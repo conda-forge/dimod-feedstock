@@ -1,5 +1,5 @@
 {% set name = "dimod" %}
-{% set version = "0.12.22" %}
+{% set version = "0.12.24" %}
 
 package:
   name: {{ name|lower }}
@@ -7,11 +7,11 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/dimod-{{ version }}.tar.gz
-  sha256: 303549a92c10318a59ff5e9089e4216661738538cd82e594b3ed692438c8be29
+  sha256: 01e148048118adf039eb7b8fec0320209c18c1d167ff8f42be7861da2831c4d1
 
 build:
   script: {{ PYTHON }} -m pip install . -vv
-  number: 1
+  number: 0
 
 requirements:
   build:
